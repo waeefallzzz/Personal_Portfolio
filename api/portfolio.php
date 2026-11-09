@@ -353,7 +353,7 @@ include __DIR__ . '/../includes/header.php';
 
         <ul class="afk-list">
           <li class="afk-item">
-            <figure class="afk-photo"><img src="/images/games.png" alt="Games" loading="lazy"></figure>
+            <figure class="afk-photo"><img src="/images/game.png" alt="Games" loading="lazy"></figure>
             <span class="afk-num">01</span>
             <h4>Games</h4>
             <p>Games for fun, and for studying how good interactions are designed.</p>
