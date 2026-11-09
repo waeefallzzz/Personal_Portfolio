@@ -19,13 +19,13 @@ LOCAL VIEWING (XAMPP)
 • Open the XAMPP Control Panel.
 • Click "Start" beside Apache. (MySQL is not needed because the portfolio has no database.)
 • Unzip the "portfolio-vercel-php_final" folder.
-• Copy the project folder to C:\xampp\htdocs\portfolio-vercel-php
+• Copy the project folder to C:\xampp\htdocs\rafols-portfolio
   (the folder must contain the "api", "includes" and "public" folders, plus vercel.json).
-• Open your web browser and go to http://localhost/portfolio-vercel-php/
+• Open your web browser and go to http://localhost/rafols-portfolio/
 • The Home page will open. Use the menu at the top to visit Profile, Portfolio and Contact.
 • Note: the folder name in htdocs must be the same as the name in the link.
-  Example: if the folder is named "portfolio-vercel-php_final", use
-  http://localhost/portfolio-vercel-php_final/
+  Example: if the folder is named "rafols-portfolio", use
+  http://localhost/rafols-portfolio/
 
 
 ONLINE PORTFOLIO VIEWING
@@ -33,7 +33,7 @@ ONLINE PORTFOLIO VIEWING
 • To view this online, copy this link and paste it in your web browser
   (Internet connection is REQUIRED):
 
-  Link: https://portfolio-vercel-phpfinal.vercel.app/
+  Link: https://vercel.com/waeefallzzz/portfolio-vercel-php_final
 
 • The Home page will open. Use the menu at the top (or the burger button on a phone)
   to visit Profile, Portfolio and Contact.
