@@ -55,7 +55,6 @@ include __DIR__ . '/../includes/header.php';
             <div class="feat-more" hidden>
               <img src="/images/net1.png" alt="Feat screenshot" loading="lazy">
               <p class="feat-long">A multi-department network built in Packet Tracer. Each department sits on its own LAN, and the groups are linked together through switches and routers. It helped me practice planning a network layout and connecting separate segments.</p>
-              <a class="button secondary feat-source" href="https://github.com/waeefallzzz" target="_blank" rel="noopener">Source code</a>
             </div>
           </article>
           <article class="feat" tabindex="0" role="button" aria-haspopup="dialog" data-category="networking">
@@ -67,7 +66,6 @@ include __DIR__ . '/../includes/header.php';
             <div class="feat-more" hidden>
               <img src="/images/net2.png" alt="Feat screenshot" loading="lazy">
               <p class="feat-long">A larger Packet Tracer topology with several branch clusters joined through highlighted WAN links. It taught me how bigger networks stay organized and how traffic is routed between sites.</p>
-              <a class="button secondary feat-source" href="https://github.com/waeefallzzz" target="_blank" rel="noopener">Source code</a>
             </div>
           </article>
           <article class="feat" tabindex="0" role="button" aria-haspopup="dialog" data-category="networking">
@@ -79,7 +77,6 @@ include __DIR__ . '/../includes/header.php';
             <div class="feat-more" hidden>
               <img src="/images/net3.png" alt="Feat screenshot" loading="lazy">
               <p class="feat-long">A network divided into multiple subnets, with each cluster of devices on its own address range. It gave me hands-on practice with subnetting and assigning addresses across a topology.</p>
-              <a class="button secondary feat-source" href="https://github.com/waeefallzzz" target="_blank" rel="noopener">Source code</a>
             </div>
           </article>
           <article class="feat" tabindex="0" role="button" aria-haspopup="dialog" data-category="networking">
@@ -91,7 +88,6 @@ include __DIR__ . '/../includes/header.php';
             <div class="feat-more" hidden>
               <img src="/images/net4.png" alt="Feat screenshot" loading="lazy">
               <p class="feat-long">The logical view of a network plan for a supermarket, with a central hub connecting many devices and a few remote groups. It shows how I plan a network around a real place and its needs.</p>
-              <a class="button secondary feat-source" href="https://github.com/waeefallzzz" target="_blank" rel="noopener">Source code</a>
             </div>
           </article>
           <article class="feat" tabindex="0" role="button" aria-haspopup="dialog" data-category="web-design">
@@ -103,7 +99,7 @@ include __DIR__ . '/../includes/header.php';
             <div class="feat-more" hidden>
               <img src="/images/web1.png" alt="Feat screenshot" loading="lazy">
               <p class="feat-long">An admin page for a small online store. It lists products with their stock status, prices and discounts, shows the total inventory value, and has a form for adding new products with an image. I built it to practice how a PHP page talks to a MySQL database.</p>
-              <a class="button secondary feat-source" href="https://github.com/waeefallzzz" target="_blank" rel="noopener">Source code</a>
+              <a class="button secondary feat-source" href="https://github.com/Carllinton/Meljune-Pet-Shop-Supplies" target="_blank" rel="noopener">Source code</a>
             </div>
           </article>
           <article class="feat" tabindex="0" role="button" aria-haspopup="dialog" data-category="figma">
@@ -115,7 +111,7 @@ include __DIR__ . '/../includes/header.php';
             <div class="feat-more" hidden>
               <img src="/images/figma1.png" alt="Feat screenshot" loading="lazy">
               <p class="feat-long">A Figma prototype for a store management system. It includes dashboard, products, categories, suppliers, inventory, point of sale and settings pages, linked together with prototype flows.</p>
-              <a class="button secondary feat-source" href="https://github.com/waeefallzzz" target="_blank" rel="noopener">Source code</a>
+              <a class="button secondary feat-source" href="https://www.figma.com/design/sFohORZHYpwjx5vN34r6ET/Meljune-Store?node-id=56-474&t=ujxxRpqbYDVjeaD7-0" target="_blank" rel="noopener">Source code</a>
             </div>
           </article>
            <article class="feat" tabindex="0" role="button" aria-haspopup="dialog" data-category="figma">
@@ -127,7 +123,7 @@ include __DIR__ . '/../includes/header.php';
             <div class="feat-more" hidden>
               <img src="/images/figma2.png" alt="Feat screenshot" loading="lazy">
               <p class="feat-long">An interactive Figma prototype made of themed pages, with sections such as the physical, spiritual, digital and future self. I used it to practice laying out content-heavy pages and linking them into a flow.</p>
-              <a class="button secondary feat-source" href="https://github.com/waeefallzzz" target="_blank" rel="noopener">Source code</a>
+              <a class="button secondary feat-source" href="figma.com/design/h2TThWP7rN3tD07zjA3VNQ/Untitled--Copy-?t=2Tevbm6TJhUsONzi-0" target="_blank" rel="noopener">Source code</a>
             </div>
           </article>
            <article class="feat" tabindex="0" role="button" aria-haspopup="dialog" data-category="figma">
@@ -139,7 +135,7 @@ include __DIR__ . '/../includes/header.php';
             <div class="feat-more" hidden>
               <img src="/images/figma3.png" alt="Feat screenshot" loading="lazy">
               <p class="feat-long">A website design for Teki Monkey made for both desktop and mobile. The prototype follows a booking flow from the details form all the way to the confirmation page.</p>
-              <a class="button secondary feat-source" href="https://github.com/waeefallzzz" target="_blank" rel="noopener">Source code</a>
+              <a class="button secondary feat-source" href="https://www.figma.com/design/9gwJUEXjiWrI1aj6cArOvT/Teki-Monkey?node-id=1-3&p=f&t=WiLCmvwP0kjL5xpz-0" target="_blank" rel="noopener">Source code</a>
             </div>
           </article>
            <article class="feat" tabindex="0" role="button" aria-haspopup="dialog" data-category="figma">
@@ -151,7 +147,7 @@ include __DIR__ . '/../includes/header.php';
             <div class="feat-more" hidden>
               <img src="/images/figma4.png" alt="Feat screenshot" loading="lazy">
               <p class="feat-long">A set of iPhone screens with a Naruto theme, including a welcome screen, login, create account, profile and home screen. I made it to practice mobile layouts and connecting screens in a prototype.</p>
-              <a class="button secondary feat-source" href="https://github.com/waeefallzzz" target="_blank" rel="noopener">Source code</a>
+              <a class="button secondary feat-source" href="https://www.figma.com/design/jKMZRuBUgVb8CWZdNNM42h/Figma-basics?node-id=1669-162202&p=f&t=wjvsPxhFzRjzAUE4-0" target="_blank" rel="noopener">Source code</a>
             </div>
           </article>
           <article class="feat" tabindex="0" role="button" aria-haspopup="dialog" data-category="multimedia">
