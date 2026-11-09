@@ -232,34 +232,12 @@ main > :last-child { margin-bottom: 0; }
 .pf-hero,
 .page-section { margin-bottom: 80px; }
 
-/* Top strip: breadcrumb on the left, page steps on the right */
-.page-bar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 16px;
-  padding: 22px 0 18px;
-  border-bottom: 1px solid var(--divider);
-  color: var(--muted);
-  font-family: var(--font-logo);
-  font-size: 0.85rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
-.page-path i { margin: 0 6px; font-style: normal; opacity: 0.5; }
-.page-path b { color: var(--nav-accent); font-weight: 400; }
-
-.page-steps { display: flex; align-items: center; gap: 6px; }
-.page-steps i { width: 20px; height: 3px; border-radius: 2px; background: var(--scroll); }
-.page-steps i.on { width: 36px; background: var(--accent); animation: stepGrow 0.6s ease both; }
 
 /* Banner: one-line lead */
 .page-banner { padding: 48px 0 40px; }
 
 .page-lead { max-width: 560px; color: var(--muted); font-size: 1.35rem; }
 
-.profile-page .page-bar { margin-bottom: 48px; }
 
 .sr-only {
   position: absolute;
@@ -731,9 +709,6 @@ button.button { font: inherit; letter-spacing: 0.1em; cursor: pointer; }
   transition: background 0.3s ease, border-color 0.3s ease;
 }
 
-.skill-group.is-top .skill-group-title { color: var(--nav-accent); }
-.skill-group.is-top .skill-group-title::before { background: var(--accent); border-color: var(--accent); }
-.skill-group.is-mid .skill-group-title::before { background: color-mix(in srgb, var(--accent) 50%, transparent); border-color: var(--accent); }
 
 /* Tiles: icon on top, name underneath, still grouped by level */
 .skill-pills {
@@ -763,7 +738,6 @@ button.button { font: inherit; letter-spacing: 0.1em; cursor: pointer; }
 
 .skill-pill img { display: block; width: 40px; height: 40px; object-fit: contain; }
 
-.skill-group.is-top .skill-pill { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
 
 /* Same slight glowing border as the Feats cards */
 .skill-pill:hover {
@@ -938,22 +912,6 @@ button.button { font: inherit; letter-spacing: 0.1em; cursor: pointer; }
 
 .feat { cursor: pointer; }
 
-/* Highlights (clients and activities) */
-.feat-grid.is-highlight { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); }
-
-.feat.is-featured {
-  border-color: var(--nav-accent);
-  box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 35%, transparent), 0 12px 30px var(--shadow);
-}
-
-.feat.is-featured:hover,
-.feat.is-featured:focus-visible {
-  border-color: var(--accent);
-  box-shadow:
-    0 0 0 1px color-mix(in srgb, var(--accent) 35%, transparent),
-    0 0 14px color-mix(in srgb, var(--accent) 30%, transparent);
-}
-
 .feat-cover {
   display: block;
   width: 100%;
@@ -963,22 +921,6 @@ button.button { font: inherit; letter-spacing: 0.1em; cursor: pointer; }
   border: 1px solid var(--line);
   border-radius: 8px;
 }
-
-.feat-flags { display: flex; flex-wrap: wrap; gap: 8px; }
-
-.feat-flag {
-  padding: 2px 10px;
-  background: var(--accent);
-  border: 1px solid var(--accent);
-  border-radius: 999px;
-  color: #04110b;
-  font-family: var(--font-logo);
-  font-size: 0.75rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-
-.feat-flag.is-outline { background: transparent; border-color: var(--nav-accent); color: var(--nav-accent); }
 
 /* Feat popup content */
 .feat-modal-title { margin: 0 52px 20px 0; font-size: clamp(1.6rem, 3vw, 2.2rem); }
@@ -991,15 +933,6 @@ button.button { font: inherit; letter-spacing: 0.1em; cursor: pointer; }
   border: 1px solid var(--line);
   border-radius: 12px;
 }
-
-.feat-gallery {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
-  gap: 12px;
-  margin-bottom: 18px;
-}
-
-.feat-gallery img { margin: 0; aspect-ratio: 1 / 1; object-fit: cover; }
 
 .feat-date {
   margin-bottom: 14px;
@@ -1209,8 +1142,6 @@ button.button { font: inherit; letter-spacing: 0.1em; cursor: pointer; }
 .portfolio-page .feat-tag { padding: 0; border: 0; }
 .portfolio-page .feat h3 { font-size: 1.15rem; }
 
-/* Dark logos (GitHub) need flipping on the dark theme */
-:root[data-theme="dark"] .skill-invert { filter: invert(1); }
 
 @media (max-width: 600px) {
   .tabs { grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: 1fr 1fr; width: 100%; }
@@ -1368,8 +1299,7 @@ button.button { font: inherit; letter-spacing: 0.1em; cursor: pointer; }
   box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 20%, transparent);
 }
 
-.form-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
-.form-actions { flex-wrap: nowrap; }
+.form-actions { display: flex; flex-wrap: nowrap; align-items: center; gap: 12px 20px; }
 .form-actions .button { padding: 10px 18px; font-size: 1rem; white-space: nowrap; }
 
 .form-note {
@@ -1516,7 +1446,6 @@ button.button { font: inherit; letter-spacing: 0.1em; cursor: pointer; }
   to   { opacity: 0; transform: translateY(-20px); }
 }
 
-@keyframes stepGrow { from { width: 20px; } }
 
 @keyframes nowPulse {
   from { box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent) 55%, transparent); }

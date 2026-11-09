@@ -7,7 +7,6 @@ include __DIR__ . '/../includes/header.php';
 
   <main class="profile-page">
 
-
     <section class="pf-hero">
 
       <div class="about-head">
@@ -108,7 +107,6 @@ include __DIR__ . '/../includes/header.php';
             <li><span class="toolkit-name">Figma</span><span class="toolkit-use">UI and prototypes</span></li>
             <li><span class="toolkit-name">Pixilart</span><span class="toolkit-use">Pixel art</span></li>
             <li><span class="toolkit-name">Canva</span><span class="toolkit-use">Graphic design</span></li>
-
 
           </ul>
         </article>

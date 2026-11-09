@@ -44,7 +44,6 @@ include __DIR__ . '/../includes/header.php';
 
     </section>
 
-
     <section class="showcase-strip" id="showcase-strip">
       <h3 class="sub-title">Showcase</h3>
       <div class="strip-grid">
