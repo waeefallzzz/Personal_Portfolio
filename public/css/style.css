@@ -1765,3 +1765,19 @@ main { overflow-x: clip; }
 
   .header.nav-ready nav .theme-toggle { margin: 16px 0 0; align-self: flex-start; }
 }
+
+/* ==========================================================
+   Phone fixes: stop the contact form overflowing the screen
+   ========================================================== */
+
+@media (max-width: 900px) {
+  .contact-split { grid-template-columns: minmax(0, 1fr); }
+  .contact-form, .contact-visual { min-width: 0; }
+  .field input, .field textarea { width: 100%; box-sizing: border-box; }
+}
+
+@media (max-width: 600px) {
+  .form-actions { flex-direction: column; flex-wrap: wrap; align-items: stretch; }
+  .form-actions .button { width: 100%; text-align: center; box-sizing: border-box; }
+  .form-note { text-align: center; }
+}
